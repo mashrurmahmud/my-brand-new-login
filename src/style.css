@@ -1,0 +1,39 @@
+
+.right_pannel{
+    
+    transition: 0.5s ease-in-out;
+
+}
+
+
+.login_btn{
+    background-color: tomato;
+    color: white;
+    padding: 15px 50px;
+    border-radius: 50px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.left_pannel{
+    background-color: blueviolet;
+    transition: 0.5s ease-in-out;
+}
+
+.left_pannel.active{
+    background-color: white;
+    
+    
+}
+
+.right_pannel.active{
+    background-color: blueviolet;
+}
+.register_btn{
+    background-color: white;
+    color: black;
+    padding: 15px 50px;
+    border-radius: 50px;
+   cursor: pointer;
+    
+}
